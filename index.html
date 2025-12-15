@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murat Vam Rad - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <h1><a href="index.html" style="color: black; text-decoration: none; font-family: Magneto; font-size: 30px">Murat Vam Rad</a></h1>
+        </div>
+        
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Искать товары...">
+            <button id="search-btn">Найти</button>
+        </div>
+        <div class="delivery-address">
+            <input type="text" placeholder="Введите адрес доставки">
+        </div>
+        
+        <div class="cart-icon">
+            <a href="cart.html">
+                 Корзина (<span id="cart-count">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div id="catalog-section">
+            <h2>Каталог товаров</h2>
+            <br>
+            <div class="category-grid">
+                
+                <a href="catalog.html?category=fruits" class="category-card">
+                    <div class="category-image" style="background-image: url('img/фрукт/фрукты.jpg');"></div>
+                    <h3>Фрукты</h3>
+                </a>
+
+                <a href="catalog.html?category=vegetables" class="category-card">
+                    <div class="category-image" style="background-image: url('img/овощ/овощи.jpg');"></div>
+                    <h3>Овощи</h3>
+                </a>
+
+                <a href="catalog.html?category=dairy" class="category-card">
+                    <div class="category-image" style="background-image: url('img/молоко/Молочные.jpg');"></div>
+                    <h3>Молочные продукты</h3>
+                </a>
+
+                <a href="catalog.html?category=meat" class="category-card">
+                    <div class="category-image" style="background-image: url('img/мясо/мясо.jpg');"></div>
+                    <h3>Мясо и Птица</h3>
+                </a>
+
+                <a href="catalog.html?category=bakery" class="category-card">
+                    <div class="category-image" style="background-image: url('img/выпечка/выпечка.jpg');"></div>
+                    <h3>Хлеб и выпечка</h3>
+                </a>
+
+                <a href="catalog.html?category=drinks" class="category-card">
+                    <div class="category-image" style="background-image: url('img/напитки/напитки.jpg');"></div>
+                    <h3>Напитки</h3>
+                </a>
+
+                <a href="catalog.html?category=fish" class="category-card">
+                    <div class="category-image" style="background-image: url('img/рыба/рыба.jpg');"></div>
+                    <h3>Рыба и морепродукты</h3>
+                </a>
+
+                <a href="catalog.html?category=grocery" class="category-card">
+                    <div class="category-image" style="background-image: url('img/бакалея/бакалея.jpg');"></div>
+                    <h3>Бакалея</h3>
+                </a>
+
+                <a href="catalog.html?category=frozen" class="category-card">
+                    <div class="category-image" style="background-image: url('img/заморозка/заморозка.jpg');"></div>
+                    <h3>Заморозка</h3>
+                </a>
+
+                <a href="catalog.html?category=sweets" class="category-card">
+                    <div class="category-image" style="background-image: url('img/конфеты/конфеты.jpg');"></div>
+                    <h3>Сладости и снеки</h3>
+                </a>
+
+                <a href="catalog.html?category=household" class="category-card">
+                    <div class="category-image" style="background-image: url('img/хозтовары/хозтовары.jpg');"></div>
+                    <h3>Хозтовары</h3>
+                </a>
+
+                <a href="catalog.html?category=pets" class="category-card">
+                    <div class="category-image" style="background-image: url('img/живот/животные.jpg');"></div>
+                    <h3>Для животных</h3>
+                </a>
+
+                <a href="catalog.html?category=baby" class="category-card">
+                    <div class="category-image" style="background-image: url('img/детские/детские.jpg');"></div>
+                    <h3>Детские товары</h3>
+                </a>
+
+                <a href="catalog.html?category=coffee_tea" class="category-card">
+                    <div class="category-image" style="background-image: url('img/кофечай/кофечай.jpg');"></div>
+                    <h3>Кофе и Чай</h3>
+                </a>
+
+                <a href="catalog.html?category=canned_goods" class="category-card">
+                    <div class="category-image" style="background-image: url('img/консервы/консервы.jpg');"></div>
+                    <h3>Консервы</h3>
+                </a>
+            </div>
+        </div>
+
+        <div id="search-results" style="display: none;">
+            <h2 id="search-title">Результаты поиска</h2>
+            <div class="product-grid" id="search-results-grid">
+                </div>
+        </div>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

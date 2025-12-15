@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Murat Vam Rad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <h1><a href="index.html" style="color: black; text-decoration: none; font-family: Magneto; font-size: 40px">Murat Vam Rad</a></h1>
+        </div>
+        
+        <div class="search-bar">
+            <input type="text" placeholder="Искать товары...">
+            <button>Найти</button>
+        </div>
+        <div class="delivery-address">
+            <input type="text" placeholder="Введите адрес доставки">
+        </div>
+        
+        <div class="cart-icon">
+            <a href="cart.html">
+                🛒 Корзина (<span id="cart-count">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main>
+        
+        <button class="back-button" onclick="history.back()">
+            &larr; Назад ко всем каталогам
+        </button>
+
+        <h2 id="category-title">Загрузка...</h2>
+        
+        <div class="product-grid">
+            </div>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
